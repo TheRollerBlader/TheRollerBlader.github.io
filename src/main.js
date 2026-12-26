@@ -115,7 +115,7 @@ function start() {
     { t: 20.5, az: 54, el: 12, H: 4.9, fov: 24, x: 0, y: 1.35, z: 0, ox: .19, oy: 0, m: [5.5, 0, .17], fit: 1 },
     { t: 21.0, az: 62, el: 11, H: 4.9, fov: 24, x: 0, y: 1.35, z: 0, ox: .19, oy: 0, m: [5.5, 0, .17], fit: 1 },
     { t: 30, az: 52, el: 14, H: 5.4, fov: 24, x: 0, y: 1.35, z: 0, ox: .2, oy: 0, m: [5.6, 0, .15], fit: 1 },
-    { t: 31, az: 66, el: 9, H: 4.3, fov: 26, x: 0, y: 1.42, z: 0, ox: .2, oy: 0, m: [5.0, 0, .15], fit: 1 },
+    { t: 31, az: 66, el: 9, H: 4.3, fov: 26, x: 0, y: 1.42, z: 0, ox: .2, oy: 0, m: [5.0, 0, .15], mf: 1.36, fit: 1 },
   ]
   const SK = [
     { t: 3.4, p: [2.5, 1, 30], a: [0, 0, 0], ox: 0 }, { t: 4.0, p: [.6, .4, 11.5], a: [0, 0, 0], ox: .2 }, { t: 4.55, p: [-1.2, .5, 9.8], a: [0, 0, 0], ox: .2 },
@@ -140,7 +140,7 @@ function start() {
   const look = new THREE.Vector3(), tmp = new THREE.Vector3(), v = new THREE.Vector3()
   function studioCam(T) {
     const [a, b, u] = seg(K, T), eye = rover.lensPos()
-    const get = k => { const xyz = k.iris ? eye : k, m = mobile && k.m; return { x: xyz.x, y: xyz.y, z: xyz.z, H: (m ? m[0] : k.H) * (k.fit ? Math.max(1, (mobile ? 1.36 : 1.5) / aspect * (mobile ? .62 : 1)) : 1), ox: m ? m[1] : k.ox, oy: m ? m[2] : k.oy } }
+    const get = k => { const xyz = k.iris ? eye : k, m = mobile && k.m; return { x: xyz.x, y: xyz.y, z: xyz.z, H: (m ? m[0] : k.H) * (k.fit ? Math.max(mobile && k.mf || 1, (mobile ? 1.36 : 1.5) / aspect * (mobile ? .62 : 1)) : 1), ox: m ? m[1] : k.ox, oy: m ? m[2] : k.oy } }
     const A = get(a), B = get(b), az = lerp(a.az, b.az, u) * Math.PI / 180, el = lerp(a.el, b.el, u) * Math.PI / 180, fov = lerp(a.fov, b.fov, u)
     const h = Math.exp(lerp(Math.log(A.H), Math.log(B.H), u)), d = h / 2 / Math.tan(fov * Math.PI / 360)
     look.set(lerp(A.x, B.x, u), lerp(A.y, B.y, u), lerp(A.z, B.z, u))
