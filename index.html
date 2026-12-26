@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Krish Bharadiya</title>
+<meta name="description" content="Krish Bharadiya builds AI for robots, drones and real-world sensing. Junior at Rock Hill High School in Prosper, Texas.">
+<meta name="theme-color" content="#e4e3df">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%2317181a'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23f0a020'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+<a class="skip" href="#sentinels">Skip to projects</a>
+<canvas id="gl" aria-hidden="true"></canvas>
+<svg id="overlay" aria-hidden="true"></svg>
+
+<header>
+  <a href="#top">Krish Bharadiya</a>
+  <nav aria-label="Main"><details class="menu"><summary>Work</summary><div>
+    <a href="#sentinels">Synthetic Sentinels</a><a href="#vision-scout">FRC Vision Scout</a><a href="#rubble-radar">Rubble Radar</a><a href="#signbridge">SignBridge</a><a href="#vibecad">VibeCAD</a><a href="#rocky">Rocky</a><a href="#more">More projects</a><a href="#hill-top-news">Hill Top News</a><a href="#awards">Awards</a><a href="#leadership">Leadership</a>
+  </div></details><a href="#contact">Contact</a></nav>
+</header>
+
+<main>
+  <section id="top" data-scene="hero">
+    <div class="pin hero">
+      <div class="intro">
+        <h1>Krish Bharadiya</h1>
+        <p>Aspiring computer engineer building AI for robots, drones and <span style="white-space:nowrap">real-world</span> sensing.</p>
+      </div>
+      <dl class="block">
+        <div><dt>School</dt><dd>Rock Hill High School, Prosper, TX</dd></div>
+        <div><dt>Class</dt><dd>2028</dd></div>
+        <div><dt>Code</dt><dd><a href="https://github.com/TheRollerBlader">GitHub</a></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="build" data-scene="build">
+    <div class="pin"><div class="copy fade">
+      <h2>I build AI systems that see, listen and act in the physical world.</h2>
+      <p>I’m working toward a degree in computer engineering, and I learn best by building.</p>
+    </div></div>
+  </section>
+
+  <section id="parts" data-scene="parts">
+    <div class="pin">
+      <h2 class="sr">What the parts do</h2>
+      <ul class="parts fade">
+        <li data-part="see"><h3>See</h3><p><a href="#sentinels">Synthetic Sentinels</a><br><a href="#vision-scout">FRC Vision Scout</a></p></li>
+        <li data-part="listen"><h3>Listen</h3><p><a href="#rubble-radar">Rubble Radar</a></p></li>
+        <li data-part="act"><h3>Act</h3><p><a href="#signbridge">SignBridge</a><br><a href="#vibecad">VibeCAD</a><br><a href="#rocky">Rocky</a></p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="dive" data-scene="dive" aria-hidden="true"><div class="pin"></div></section>
+
+  <div class="space">
+    <section id="sentinels" data-scene="s1">
+      <div class="pin"><div class="copy fade">
+        <h2 class="big">Synthetic Sentinels</h2>
+        <p>Multi-agent AI for planetary defense. It looks for near-Earth asteroids, then checks its own findings.</p>
+        <p class="meta">With Ramcharit Podamala, May 2025 to Feb 2026</p>
+      </div></div>
+    </section>
+    <section data-scene="s2">
+      <div class="pin"><div class="copy fade">
+        <h3>First, find everything that might be an asteroid</h3>
+        <p>A YOLO model scans the image and boxes each candidate.</p>
+      </div></div>
+    </section>
+    <section data-scene="s3">
+      <div class="pin"><div class="copy fade">
+        <h3>Then, throw out the false alarms</h3>
+        <p>An XGBoost model verifies each detection before the system accepts it.</p>
+      </div></div>
+    </section>
+    <section data-scene="s4">
+      <div class="pin"><div class="copy fade">
+        <h3>Run the odds, not one guess</h3>
+        <p>A Monte Carlo simulation built in Unity plays out many possible outcomes. The project also includes a three-tier space telescope design.</p>
+      </div></div>
+    </section>
+    <section data-scene="s5" id="results">
+      <div class="pin"><div class="copy fade">
+        <h3>Where it placed</h3>
+        <ul class="awards">
+          <li><b>2nd internationally</b><span>International Science and Research Competition, Mar 2026</span></li>
+          <li><b>3rd place, National Space Society Award</b><span>Dallas Regional Science &amp; Engineering Fair, Feb 2026</span></li>
+        </ul>
+        <p class="meta">Built with Python, YOLO, XGBoost and Unity</p>
+      </div></div>
+    </section>
+
+    <section id="vision-scout" data-scene="f1">
+      <div class="pin"><div class="copy fade">
+        <h2 class="big">FRC Vision Scout</h2>
+        <p>A YOLO model that spots game pieces and robot bumpers on a FIRST Robotics field.</p>
+        <p class="meta">Mercs Robotics, FRC Team 6369</p>
+      </div></div>
+    </section>
+    <section data-scene="f2">
+      <div class="pin"><div class="copy fade">
+        <h3>Trained in a stadium that doesn’t exist</h3>
+        <p>The training images come from a Blender pipeline that renders the field and the arena around it.</p>
+        <p class="meta">Built with Python, YOLO, OpenCV and Blender</p>
+        <p class="links"><a href="https://github.com/TheRollerBlader/frc-vision-scout">Code on GitHub</a></p>
+      </div></div>
+    </section>
+  </div>
+
+  <div class="day">
+    <section id="rubble-radar" data-scene="l1">
+      <div class="pin"><div class="copy fade">
+        <h2 class="big">Rubble Radar</h2>
+        <p>I’m building a low-cost radar to help rescuers find people trapped under rubble by sensing their breathing.</p>
+        <p class="meta">ISEF track, 2026–27, in progress</p>
+      </div></div>
+    </section>
+    <section data-scene="l2">
+      <div class="pin"><div class="copy fade">
+        <h3>Finding a breath in the noise</h3>
+        <p>A breathing chest moves only a few millimeters, and footsteps or generators can hide it. A 24 GHz radar looks for the motion while a second sensor records the shaking, so it can be filtered out.</p>
+        <p class="meta">Goal: under $100 in parts. Testing will use a motorized rig, not people.</p>
+      </div></div>
+    </section>
+
+    <section id="signbridge" data-scene="a1">
+      <div class="pin"><div class="copy fade">
+        <h2 class="big">SignBridge</h2>
+        <p>A real-time translator that turns American Sign Language on a webcam into English.</p>
+        <p class="meta">With Kush Bharadiya. 1st place, Raven Hacks VTL, Mar 2026</p>
+      </div></div>
+    </section>
+    <section data-scene="a2">
+      <div class="pin"><div class="copy fade">
+        <h3>A hand becomes 21 points</h3>
+        <p>MediaPipe finds the landmarks and a PyTorch model reads them as fingerspelling or whole words. Gemini predicts the next word and speaks it aloud.</p>
+        <p class="meta">Built with React, TypeScript, FastAPI and WebSockets</p>
+        <p class="links"><a href="https://projectsignbridge.netlify.app">Try it</a><a href="https://github.com/TheRollerBlader/SignBridge">Code</a><a href="https://devpost.com/software/project-signbridge">Devpost</a></p>
+      </div></div>
+    </section>
+
+    <section id="vibecad" data-scene="v1">
+      <div class="pin"><div class="copy fade">
+        <h2 class="big">VibeCAD</h2>
+        <p>Describe a part in plain language and get a parametric CAD model back.</p>
+        <p class="prompt" aria-label="Example request: A centering ring with six holes around the bore"><span id="typed">A centering ring with six holes around the bore</span></p>
+      </div></div>
+    </section>
+    <section data-scene="v2" class="grab">
+      <div class="pin"><div class="copy fade">
+        <h3>Go on, turn it around</h3>
+        <p>Drag the part to spin it. In VibeCAD you can move the view with hand gestures, tracked by MediaPipe.</p>
+        <p class="meta">With Kush Bharadiya. Built with build123d and MediaPipe</p>
+        <p class="links"><a href="https://github.com/TheRollerBlader/vibecad">Code on GitHub</a></p>
+      </div></div>
+    </section>
+
+    <section id="rocky" data-scene="r1">
+      <div class="pin"><div class="copy fade">
+        <h2 class="big">Rocky</h2>
+        <p>Our American Rocketry Challenge rocket. I founded Rock Hill Rocketry and designed it.</p>
+        <p class="meta">Aug 2025 to present</p>
+      </div></div>
+    </section>
+    <section data-scene="r2">
+      <div class="pin"><div class="copy fade">
+        <h3>Flown in software first</h3>
+        <p>OpenRocket simulations and motor sweeps shaped the design before the CAD and build plans.</p>
+      </div></div>
+    </section>
+    <section data-scene="r3">
+      <div class="pin"><div class="copy fade">
+        <h3>What goes up needs a plan to come down</h3>
+        <p class="links"><a href="https://rocky-rocketry.netlify.app">See the Rocky site</a></p>
+      </div></div>
+    </section>
+
+    <section id="about" data-scene="e1">
+      <div class="pin"><div class="copy fade">
+        <h2>Most of my work sits where software meets hardware.</h2>
+        <p>I lead AI work for Mercs Robotics, founded my school’s American Rocketry Challenge team and report for Hill Top News. I’m also launching DriveLab, a nonprofit that will teach middle schoolers engineering through RC cars.</p>
+      </div></div>
+    </section>
+
+    <section id="record" data-scene="record">
+      <div class="band" id="more">
+        <h2>More projects</h2>
+        <ul class="cards">
+          <li><h3>RelayAid</h3><p>A disaster-response web app built at HackUTD 2026.</p><p class="meta">React, TypeScript, NVIDIA Nemotron, SpacetimeDB</p><p class="links"><a href="https://relayaid.us">Visit relayaid.us</a></p></li>
+          <li><h3>Flood Alert</h3><p>A drone and an app that predict low-water-crossing alerts for Prosper, Frisco and McKinney.</p><p class="meta">Congressional App Challenge 2026, with Lalit Gudla, Ramcharit Podamala and Moosa Mir</p></li>
+          <li><h3>Geomagnetic storm risk</h3><p>A physics-constrained graph network that forecasts the currents solar storms push into power grids.</p><p class="meta">AGU Bright STaRS 2026, with Ramcharit Podamala</p></li>
+          <li><h3>Gurukul Bhasha AI</h3><p>Pairs lectures with images so viewers with limited Gujarati can follow along.</p></li>
+        </ul>
+      </div>
+      <div class="band">
+        <h2>Photos and video</h2>
+        <ul class="media" id="media"></ul>
+      </div>
+      <div class="band" id="hill-top-news">
+        <h2>Hill Top News</h2>
+        <ul class="media" id="news"></ul>
+      </div>
+      <div class="band" id="awards">
+        <h2>Research and awards</h2>
+        <ul class="rows">
+          <li><b>2nd place internationally</b><span>International Science and Research Competition</span><span>Synthetic Sentinels, 2026</span></li>
+          <li><b>3rd place, National Space Society Award</b><span>Dallas Regional Science &amp; Engineering Fair</span><span>Synthetic Sentinels, 2026</span></li>
+          <li><b>1st place</b><span>Raven Hacks VTL</span><span>SignBridge, 2026</span></li>
+          <li><b>NSPA Pacemaker, broadcast news program</b><span>Team award</span><span>Hill Top News, 2026</span></li>
+          <li><b>AGU Bright STaRS</b><span>Research program</span><span>Geomagnetic storm risk, 2026</span></li>
+        </ul>
+      </div>
+      <div class="band" id="leadership">
+        <h2>Leadership</h2>
+        <ul class="rows">
+          <li><b>AI Lead, Mercs Robotics</b><span>Leads AI work for FRC Team 6369, including object detection.</span><span>Aug 2026 to present</span></li>
+          <li><b>Founder, DriveLab</b><span>Launching a volunteer-led nonprofit, 501(c)(3) pending, that will teach grades 6–8 through an eight-session RC car program.</span><span>Oct 2026 to present</span></li>
+          <li><b>Founder, Rock Hill Rocketry</b><span>Started the team and designed its competition rocket.</span><span>Aug 2025 to present</span></li>
+          <li><b>Broadcast Reporter, Hill Top News</b><span>Reports and edits news packages for the school broadcast program.</span><span>Present</span></li>
+          <li><b>Volunteer Media Lead, Shree Swaminarayan Gurukul</b><span>Created an AI-animated children’s series and Gurukul Bhasha AI.</span><span>Jun 2026 to present</span></li>
+          <li><b>AI Lead, Prosper Engineering (FRC)</b><span>Led AI projects and set up a scouting program.</span><span>Jan to May 2026</span></li>
+          <li><b>Founder, Python Tutoring</b><span></span><span>Jun to Aug 2026</span></li>
+          <li><b>Founder, Sana Data LLC</b><span>Student web-development business.</span><span>Jun to Aug 2025</span></li>
+          <li><b>Volunteer, FIRST LEGO League event</b><span></span><span>Dec 2026</span></li>
+        </ul>
+      </div>
+      <div class="band" id="skills">
+        <h2>Skills</h2>
+        <dl class="skills">
+          <div><dt>Languages and software</dt><dd>Python, TypeScript, JavaScript, React, FastAPI, Unity</dd></div>
+          <div><dt>AI and vision</dt><dd>PyTorch, YOLO, OpenCV, MediaPipe, XGBoost</dd></div>
+          <div><dt>Hardware and CAD</dt><dd>Electronics, Pixhawk and QGroundControl, build123d, OpenRocket, 3D printing</dd></div>
+          <div><dt>Media</dt><dd>Premiere Pro, motion graphics, Blender</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <footer id="contact" data-scene="contact">
+      <div>
+        <h2 class="big">Let’s build something.</h2>
+        <p><a href="mailto:bharadiyakrish@gmail.com">bharadiyakrish@gmail.com</a></p>
+        <p class="links"><a href="https://github.com/TheRollerBlader">GitHub</a><a href="https://linkedin.com/in/krish-bharadiya">LinkedIn</a><a href="https://devpost.com/bharadiyakrish">Devpost</a></p>
+      </div>
+    </footer>
+  </div>
+</main>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
